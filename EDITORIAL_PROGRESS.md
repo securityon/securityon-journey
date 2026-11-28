@@ -1,8 +1,27 @@
 # Bilingual Notes editorial progress
 
-Last updated: 2026-11-21 (Asia/Seoul).
+Last updated: 2026-11-28 (Asia/Seoul).
 
 ## Resume here
+
+### 2026-11-28: KSDC E-STAT 3.0 advanced training
+
+Prepared bilingual drafts from KSDC's 1:30:43 advanced training recording.
+The Korean auto-generated captions are retained locally in tmp/ksdc-estat/.
+Reviewed the substantive demonstration and Q&A segments. The recording is
+unlisted, so the public-facing drafts link to KSDC's public overview. They
+cover method selection, the 2019 values survey, recoding and cross-tabulation,
+annual correlation, missing codes and paired scores. Software steps refer to
+the recorded demonstrations. No attendance or hands-on runs are claimed.
+Local preview and draft production builds passed. Verified both routes,
+list and adjacent order, translation links, table wrappers and OG images.
+Draft routes and links were excluded from production output. Focused
+formatting and source lint passed. Default lint still reports the existing
+temporary QA helper errors. The author approved the commit and push of the
+reviewed bilingual pair. Both Notes now use draft:false. Remote main matched
+local HEAD at e937247 before publication.
+The publication build passed. Verified both detail pages, list and adjacent
+order, translation links, OG images and RSS in the generated site.
 
 ### 2026-11-21: KSDC survey and ICPSR publication approval
 
