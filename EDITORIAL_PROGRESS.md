@@ -1,8 +1,33 @@
 # Bilingual Notes editorial progress
 
-Last updated: 2026-11-28 (Asia/Seoul).
+Last updated: 2026-12-16 (Asia/Seoul).
 
 ## Resume here
+
+### 2026-12-16: Windows workstation Note 9, publication approval
+
+Prepared the KO/EN pair from the author's 15 December Markdown drafts.
+Kept the supplied date and translation key.
+Compared Notes 5–8 with the December record, including the original
+TensorFlow status, VS Code installer scope, CUDA release labels and the
+llama.cpp tag and commit. Checked the CUDA 13 TensorFlow wheel on PyPI and
+the three Ubuntu revisions against USN-9466-1. December test outcomes
+come from the author's account. No workstation experiments were rerun.
+The disconnected tests preceded the OpenSSL update. The later restore
+used a separate distribution on the same drive with the network reconnected.
+The isolated preview and draft production build both passed. Verified
+both languages, translation and Note 8 links, seven wrapped tables per
+language, list order, adjacent links, RSS, 1200 × 630 OGs and references.
+Draft routes, list entries and RSS entries were absent in production.
+All five code/output blocks per language match the ZIP. Focused formatting,
+source lint and diff checks passed. Default lint found existing no-console
+errors under tmp/. Local reading copy: tmp/Note-09-review-20261216.html.
+The author approved committing and pushing the reviewed pair. Both Notes
+now use draft: false and match the approved preview sources.
+The publication build passed. Rechecked both generated pages, translation
+and Note 8 links, tables, list and adjacent order, RSS and OG images.
+Pagefind indexed 78 pages. Local and remote main matched at 2d13733
+before the publication commit.
 
 ### 2026-11-28: KSDC E-STAT 3.0 advanced training
 
