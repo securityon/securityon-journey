@@ -1,8 +1,32 @@
 # Bilingual Notes editorial progress
 
-Last updated: 2026-12-16 (Asia/Seoul).
+Last updated: 2026-12-20 (Asia/Seoul).
 
 ## Resume here
+
+### 2026-12-20: Windows workstation Note 10, publication approval
+
+Prepared the bilingual pair from the author's 15 December ZIP. Both files
+retain sortOrder: 1, following Note 9 at the same timestamp.
+Checked the references to Notes 8 and 9 and the MacBook retrieval example.
+All five new models were tested with internet access. The disconnected
+retest is still planned. The Python check used a separate expression.
+The recorded outputs and measurements come from the author's drafts.
+Kept the six code/output samples and the quoted answer in each language.
+Adjusted the Korean title and both summaries for the OG images. Checked
+the 1200 × 630 images visually. Both isolated preview and draft builds
+passed. Verified both preview routes, translation links, Note 9 adjacency,
+list order, body links, wrapped tables, OG references and RSS. The draft
+build excluded Note 10 from routes, lists, Note 9 navigation, sitemap and RSS.
+Focused formatting, source lint and whitespace checks passed. Default
+lint reports 82 existing errors in tmp/. Local bilingual reading copy
+with section links: tmp/Note-10-review-20261220.html.
+The author approved the commit and push. Both files now use draft: false
+and match the reviewed preview sources.
+The publication build passed and Pagefind indexed 80 pages. Both articles
+and OG images match the preview. Verified language links, lists, Note 9
+adjacency, body links, tables and RSS. Local and remote main matched at
+b554485 before this publication commit.
 
 ### 2026-12-16: Windows workstation Note 9, publication approval
 
