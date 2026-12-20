@@ -759,11 +759,9 @@ Do not:
 - merge university and programme / degree onto one line;
 - restore a graduate-school label in this Education display without an explicit content request.
 
-If a formal context requires the official English graduate-school name, use:
-
-`Graduate School of Technology & Convergence`
-
-Do not use `Graduate School of Techno-Convergence`.
+Use `국립공주대학교 AI공학대학원` in Korean profile prose where the graduate
+school is named. Keep the English profile's university and programme wording
+unless the formal school name is needed and verified with the university.
 
 ## Archives, RSS, and search
 

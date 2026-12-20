@@ -4,6 +4,18 @@ Last updated: 2026-12-20 (Asia/Seoul).
 
 ## Resume here
 
+### 2026-12-20: Graduate school name, publication approval
+
+Updated three Korean references on Home and About, separating the 2026
+start of the degree from the current affiliation in the timeline. Retained
+the programme, English wording and two-line Education display. Updated
+both editorial guides to avoid reintroducing the old English name.
+No effective date or unverified English name was added. The build, source
+lint, focused formatting and whitespace checks passed. Generated output
+has three new references and no old names. Default lint still reports
+82 existing errors under tmp/. The author approved committing and pushing
+the reviewed name change. Local and remote main matched at 02dd72b.
+
 ### 2026-12-20: Windows workstation Note 10, publication approval
 
 Prepared the bilingual pair from the author's 15 December ZIP. Both files
