@@ -3,7 +3,7 @@ title: "Updating and Retesting the Research Environment Before Moving to a Restr
 description: "I ran a GPU training step with stable TensorFlow 2.22, rebuilt three Python environments and recovered the llama.cpp source offline. After reconnecting, I updated OpenSSL and restored a new WSL backup."
 lang: en
 translationKey: research-environment-update-before-network-restrictions
-pubDatetime: 2026-12-15T00:00:00+09:00
+pubDatetime: 2026-12-16T06:55:27+09:00
 tags:
   - research-journey
   - windows

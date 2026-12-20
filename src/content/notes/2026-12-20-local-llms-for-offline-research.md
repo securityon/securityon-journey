@@ -3,7 +3,7 @@ title: "오프라인 연구에 쓸 로컬 LLM 준비"
 description: "같은 코드에 두 모델은 18과 20으로 답했습니다. 코드 검토와 한국어 문단 검색, 이메일 주소 마스킹을 시험했습니다."
 lang: ko
 translationKey: local-llms-for-offline-research
-pubDatetime: 2026-12-15T00:00:00+09:00
+pubDatetime: 2026-12-20T13:02:26+09:00
 sortOrder: 1
 tags:
   - research-journey

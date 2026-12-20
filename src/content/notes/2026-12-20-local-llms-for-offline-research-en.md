@@ -3,7 +3,7 @@ title: "Preparing Local LLMs for Offline Research"
 description: "Two models gave me 18 and 20 for the same code. I tested code review, Korean passage retrieval and email masking."
 lang: en
 translationKey: local-llms-for-offline-research
-pubDatetime: 2026-12-15T00:00:00+09:00
+pubDatetime: 2026-12-20T13:02:26+09:00
 sortOrder: 1
 tags:
   - research-journey

@@ -4,6 +4,22 @@ Last updated: 2026-12-20 (Asia/Seoul).
 
 ## Resume here
 
+### 2026-12-20: Windows Notes 9 and 10 publication dates, approval
+
+Corrected the KO/EN filenames and pubDatetime values using the original
+origin/main push records in Korea time. Note 9 (b554485) was pushed on
+16 December at 06:55:27 and Note 10 (02dd72b) on 20 December at 13:02:26.
+This supersedes the shared 15 December publication date below. The body
+dates describe the work itself and remain unchanged. Compared all four
+sources with the snapshots in tmp/note9-10-dates-20261220/. Only the
+publication timestamps changed within the files. The build, site lint,
+focused formatting and whitespace checks passed. Verified both languages'
+list order, displayed dates, original URLs, translation and adjacent links,
+RSS, publication metadata and OG dates. Default lint still reports 82
+existing errors in tmp/. The author approved committing and pushing the
+date correction. Local and remote main matched at 2dd0978. Rechecked all
+four files against HEAD and confirmed the dates in the generated pages.
+
 ### 2026-12-20: Graduate school name, publication approval
 
 Updated three Korean references on Home and About, separating the 2026

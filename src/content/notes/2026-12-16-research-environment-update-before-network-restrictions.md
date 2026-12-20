@@ -3,7 +3,7 @@ title: "제한망 진입 전 연구환경 업데이트와 재검증"
 description: "TensorFlow 2.22 정식판으로 GPU 학습을 한 단계 실행했습니다. 인터넷을 끊고 Python 환경 세 개와 llama.cpp 소스를 복구한 뒤, 재연결 후 OpenSSL을 업데이트하고 새 WSL 백업을 복원했습니다."
 lang: ko
 translationKey: research-environment-update-before-network-restrictions
-pubDatetime: 2026-12-15T00:00:00+09:00
+pubDatetime: 2026-12-16T06:55:27+09:00
 tags:
   - research-journey
   - windows
